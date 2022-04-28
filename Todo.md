@@ -1,9 +1,10 @@
 ## 28 Apr 2022
 
-* test the latest code works on 2014 Gen 1.1 Leaf [do this always!]
+* test the latest code works on 2014 Gen 1.1 Leaf before adding to Github [do this always!] 
 * add STL file for panel cable clip
 * add STL file for level shifter
-* add latest STL file for main board
+* add STL file for the latest main board
+* add STL file for the on-dash display frame (as opposided to the IN-dash frame)
 * auto set X & Y axis scale depending on the battery SOH (100% SOH -> 200km max range, 70% SOH -> 100km max range)
 * what should the push button be used for?! (flush the EEPROM, turn Trip feature on/off, other?)
 * further refine the functions so that the chart size can be adjusted easily
