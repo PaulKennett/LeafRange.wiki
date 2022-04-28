@@ -2,8 +2,8 @@ My range formula goes like this:
 
 1. define some constants:
 
-`   MILES_TO_KM = 1.609344F // for convertion Miles to km`
-`   GIDS_TURTLE 8 // the upper bound of the number of Gids at which you hit turtle mode. I use this as the bottom of my range (ie "0 km") `
+`   MILES_TO_KM = 1.609344F // for convertion Miles to km
+   GIDS_TURTLE 8 // the upper bound of the number of Gids at which you hit turtle mode. I use this as the bottom of my range (ie "0 km") `
 
 2. Read from the Car-CAN bus: 
 
