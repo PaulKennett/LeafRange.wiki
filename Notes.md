@@ -2,13 +2,14 @@ My range formula goes like this:
 
 1. define some constants:
 
-`   MILES_TO_KM = 1.609344F // for convertion Miles to km
-   GIDS_TURTLE 8 // the upper bound of the number of Gids at which you hit turtle mode. I use this as the bottom of my range (ie "0 km") `
+>    MILES_TO_KM = 1.609344F // for convertion Miles to km
+>    GIDS_TURTLE 8 // the upper bound of the number of Gids at which you hit turtle mode. I use this as the bottom of my range (ie "0 km")
+
 
 2. Read from the Car-CAN bus: 
 
-`   raw_gids = ID 0x5b3 byte [5]`
-   `raw_battery_pack_temp = ID 0x5b3 byte [0]`
+`   raw_gids = ID 0x5b3 byte [5]
+    raw_battery_pack_temp = ID 0x5b3 byte [0]
    `raw_battery_soh = ID 0x5b3 byte [1] >> 1`
 
 3. Then:
