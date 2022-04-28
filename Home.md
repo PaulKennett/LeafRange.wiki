@@ -1,4 +1,4 @@
 LeafRange wiki
 
-* [Notes]
-* [Todo]
+* [[Notes]]
+* [[Todo]]
