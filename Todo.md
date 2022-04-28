@@ -1,4 +1,4 @@
-=== 28 Apr 2022 ===
+## 28 Apr 2022
 
 * test the latest code works on 2014 Gen 1.1 Leaf [do this always!]
 * add STL file for panel cable clip
