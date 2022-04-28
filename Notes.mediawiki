@@ -1,4 +1,4 @@
-!!My range formula
+==My range formula==
 
 
 1. define some constants:
