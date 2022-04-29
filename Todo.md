@@ -2,7 +2,7 @@ Always:
 
 * test the latest code works on 2014 Gen 1.1 Leaf before adding to Github
 
-## 28 Apr 2022
+### 28 Apr 2022
 
 * auto set X & Y axis scale depending on the battery SOH (100% SOH -> 200km max range, 70% SOH -> 100km max range)
 * what should the push button be used for?! (flush the EEPROM, turn Trip feature on/off, other?)
