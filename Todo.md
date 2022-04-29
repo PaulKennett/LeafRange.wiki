@@ -10,7 +10,7 @@ Always:
 * make it simpler to turn the Trip feature on/off
 * update the Mega2560 motherboard design and test
 * might need to go back to using a Pro Mini (for the extra program space)
-* redesign the whole project to use SMD components on a single PCB
+* redesign the whole project to use SMD components on a single PCB (long term aspiration - currently beyond my skill level)
 
 ----
 
