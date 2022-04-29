@@ -22,5 +22,5 @@ Features from top left):
 1. Room for a 5V-3.3V DC-DC buck module (I couldn't quite descide if this should be here or on the the main motherboard - so I allowed for either way. Don't install more than 1 though!)
 2. 10-way IDC box header
 3. TXS0108E level shifter module
-4. 8-way flat flex goes here. (I started with 10-way flat flex and just trimmed the excess off with scissors.)
+4. 8-way flat flex goes here. (I started with 10-way flat flex and just trimmed the excess off with scissors.) The other end of the flat flex shoul;d match up perfectly with the display
 
