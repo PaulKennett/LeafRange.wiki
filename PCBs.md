@@ -1,6 +1,6 @@
-## Motherboard for Pro Micro/Mini
+## Motherboard for Arduino Micro/Pro Mini
 
-![LeafRange motherboard PCB for Arduino Pro Micro/Mini](http://www.kennett.co.nz/paul/LeafRange/LeafRange-motherboard-v3C-25042022-400x641.png)
+![LeafRange motherboard PCB for Arduino Micro/Pro Mini](http://www.myonlinediary.com/uploads/Energy/LeafRange-for-Micro-V04A.jpg)
 
 Features (from top left):
 1. SW2 is for a push button switch - I don't currently use this in the LeafRange code yet, but it is used in the LeafSOC code.
@@ -12,7 +12,7 @@ Features (from top left):
 7. MCP2515 is for the MCP2515 module. I use standoffs so that I can plug the module in up-side-down easily.
 8. J1 is for a 2x3 header that holds two jumpers - for selecting Car-CAN (for LeafRange project) or EV-CAN (for LeafSOC project)
 9. OBS2 is for the OCB2 plug. (Note: the holes are not big enough for the socket bought so I just soldered the pins to the top of the pads.)
-
+10. Dimensions are: 80 * 55 mm for version 0.4A board
 
 ## PCB for level shifter module
 
