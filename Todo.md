@@ -1,6 +1,4 @@
-Always:
 
-* test the latest code works on 2014 Gen 1.1 Leaf before adding to Github
 
 ### 28 Apr 2022
 
@@ -15,6 +13,7 @@ Always:
 ----
 
 Done:
+* tested the V113 code works on 2014 Gen 1.1 Leaf
 * add STL file for panel cable clip
 * add STL file for level shifter
 * add STL file for the latest main board
