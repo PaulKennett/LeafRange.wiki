@@ -13,6 +13,7 @@ Features :
 8. J1 is for a 2x3 header that holds two jumpers - for selecting Car-CAN (for LeafRange project) or EV-CAN (for LeafSOC project)
 9. OBS2 is for the OCB2 plug. (Note: the holes are not big enough for the socket bought so I just soldered the pins to the top of the pads.)
 10. Dimensions are: 80 * 55 mm for version 0.4A board
+11. This board can also be used for the LeafSOC project. You need to move the CAN jumpers (J1) from Car-CAN to EV-CAN. The OLED display used in the LeafSOC project does not need the 5V-to-3.3V DC-DC converter, so you can leave that off.
 
 ## PCB for level shifter module
 
