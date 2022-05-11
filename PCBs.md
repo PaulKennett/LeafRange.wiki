@@ -2,7 +2,7 @@
 
 ![LeafRange motherboard PCB for Arduino Micro/Pro Mini](http://www.myonlinediary.com/uploads/Energy/LeafRange-for-Micro-V04A.jpg)
 
-Features (from top left):
+Features :
 1. SW2 is for a push button switch - I don't currently use this in the LeafRange code yet, but it is used in the LeafSOC code.
 2. H1 is a header in parallel with the switch - so you can add an external push button if you want.
 3. Display is a 10 way IDC box header socket - for the 10 way ribbon cable leading off to the display.
